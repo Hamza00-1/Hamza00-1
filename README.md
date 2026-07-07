@@ -7,6 +7,11 @@ I am a passionate and driven student currently pursuing a degree in **Computer S
 
 ## 🚀 Featured Projects
 
+### [🏫 CampusOps: Full-Stack University Management System](https://github.com/Hamza00-1/CampusOps-)
+A sophisticated, enterprise-grade ERP system for university management, featuring a React frontend and a robust Node.js/PostgreSQL backend. It handles everything from academic planning and grade management to automated payment processing and multi-channel notifications.
+- **Key Tech**: React, Node.js, Prisma, PostgreSQL, Redis, Docker, JWT/RBAC.
+- **Highlights**: 13 integrated backend modules, automated Telegram/Email notifications, and a layered architecture with real-time data synchronization.
+
 ### [🛡️ Aegis Forensics: Digital Forensics & Threat Triage Suite](https://github.com/Hamza00-1/Toulkit-digital-forensics-toolkit)
 A comprehensive dual-interface (Desktop GUI & Web) forensic toolkit designed for security researchers and incident responders. It features modular engines for metadata extraction, log abstraction, cryptographic integrity, and raw data carving.
 - **Key Tech**: Python (Flask, PyQt5), MySQL, VirusTotal API, Pandas, Regex.
