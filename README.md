@@ -1,7 +1,13 @@
 # Hi there, I'm Hamza Khchichine 👋
 
-### 🎓 Computer Science & Cybersecurity Engineering Student
-I am a passionate and driven student currently pursuing a degree in **Computer Science and Cybersecurity Engineering** at the **Euro-Mediterranean University of Fez (UEMF)** in Morocco. My work focuses on bridging the gap between robust software development, advanced algorithmic analysis, and secure system architecture.
+### 🎓 2nd Year Computer Science & Cybersecurity Engineering Student
+I am a passionate and driven student currently in my **2nd Year of the Computer Science and Cybersecurity Engineering Cycle** at the **Euro-Mediterranean University of Fez (UEMF)** in Morocco. My work focuses on bridging the gap between robust software development, advanced algorithmic analysis, and secure system architecture.
+
+<div align="center">
+  <a href="https://hamzakh-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/View_My_Cybersecurity_Portfolio-0D0D12?style=for-the-badge&logo=vercel&logoColor=00f0ff" alt="Cyber Portfolio Badge">
+  </a>
+</div>
 
 ---
 
