@@ -5,6 +5,13 @@ I am a passionate and driven student currently pursuing a degree in **Computer S
 
 ---
 
+## 🔗 Quick Links
+- **🌐 Portfolio**: [hamzakh-portfolio.vercel.app](https://hamzakh-portfolio.vercel.app)
+- **💼 LinkedIn**: [Hamza Khchichine](https://www.linkedin.com/in/hamza-khchichine-1b68952b5)
+- **📧 Email**: [hamza.khchichine@eidia.ueuromed.org](mailto:hamza.khchichine@eidia.ueuromed.org)
+
+---
+
 ## 🚀 Featured Projects
 
 ### [🏫 CampusOps: Full-Stack University Management System](https://github.com/Hamza00-1/CampusOps-)
@@ -60,9 +67,9 @@ A professional desktop application built with a layered MVVM + Repository archit
 ---
 
 ## 🌱 Get in Touch
-
 I am always open to connecting with fellow students, developers, and professionals in the tech and cybersecurity fields.
 
+- **Portfolio**: [hamzakh-portfolio.vercel.app](https://hamzakh-portfolio.vercel.app)
 - **LinkedIn**: [Hamza Khchichine](https://www.linkedin.com/in/hamza-khchichine-1b68952b5)
 - **Email**: [hamza.khchichine@eidia.ueuromed.org](mailto:hamza.khchichine@eidia.ueuromed.org)
 
