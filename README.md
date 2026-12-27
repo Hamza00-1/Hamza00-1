@@ -18,6 +18,28 @@ I am a passionate and driven student currently in my **2nd Year of the Computer 
 
 ---
 
+## 🧠 AI Security | SecDojo Labs
+
+Hands-on cybersecurity training at the intersection of AI systems, Model Context Protocol (MCP), and threat-informed security.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Labs_Completed-3-0D0D12?style=for-the-badge&logoColor=00f0ff" alt="3 labs completed">
+  <img src="https://img.shields.io/badge/All_Lab_Scores-100%25-00897B?style=for-the-badge" alt="100% score across all three labs">
+  <img src="https://img.shields.io/badge/Focus-AI_%26_MCP_Security-5838BE?style=for-the-badge" alt="Focus: AI and MCP Security">
+</p>
+
+| Lab | Level | Score | MITRE TTPs | Completed |
+| :--- | :---: | :---: | :---: | :--- |
+| **OpenClaw** — AI Security | `Advanced` | **100%** | 29 | Dec 2026 |
+| **Nebula** — AI & MCP Security, Unauthorized Access | `Intermediate` | **100%** | 16 | Dec 2026 |
+| **MCP** — AI Security & Model Context Protocol | `Intermediate` | **100%** | 22 | Nov 2026 |
+
+> **Issuer:** SecDojo · Statements of Lab Completion
+>
+> **Focus areas:** AI security, MCP security, unauthorized access, and MITRE TTPs.
+
+---
+
 ## 🚀 Featured Projects
 
 ### [🏫 CampusOps: Full-Stack University Management System](https://github.com/Hamza00-1/CampusOps-)
@@ -57,7 +79,7 @@ A professional desktop application built with a layered MVVM + Repository archit
 | Category | Technologies |
 | :--- | :--- |
 | **Programming** | C++, Python, C, Rust, PHP, JavaScript, Bash |
-| **Cybersecurity** | Purple Teaming, Digital Forensics, Hardening, Ethical Hacking, Cryptography |
+| **Cybersecurity** | Purple Teaming, Digital Forensics, Hardening, Ethical Hacking, Cryptography, AI Security, MCP Security |
 | **Networking** | Cisco Packet Tracer, VLANs, ACLs, Inter-VLAN Routing, STP |
 | **Frameworks & Tools** | Qt, Flask, Git, Linux (Kali, Ubuntu), MySQL, PHPMailer |
 
