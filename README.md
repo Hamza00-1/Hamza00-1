@@ -28,6 +28,25 @@ Hands-on cybersecurity training at the intersection of AI systems, Model Context
   <img src="https://img.shields.io/badge/Focus-AI_%26_MCP_Security-5838BE?style=for-the-badge" alt="Focus: AI and MCP Security">
 </p>
 
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="certificates/openclaw.png"><img src="certificates/openclaw.png" width="100%" alt="OpenClaw — SecDojo Advanced Lab Completion Certificate"></a>
+      <br><strong>OpenClaw</strong><br><sub>Advanced · AI Security</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="certificates/nebula.png"><img src="certificates/nebula.png" width="100%" alt="Nebula — SecDojo Intermediate Lab Completion Certificate"></a>
+      <br><strong>Nebula</strong><br><sub>Intermediate · MCP Security</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="certificates/mcp.png"><img src="certificates/mcp.png" width="100%" alt="MCP — SecDojo Intermediate Lab Completion Certificate"></a>
+      <br><strong>MCP</strong><br><sub>Intermediate · AI Security</sub>
+    </td>
+  </tr>
+</table>
+
+*Select any certificate to view the original page at full resolution.*
+
 | Lab | Level | Score | MITRE TTPs | Completed |
 | :--- | :---: | :---: | :---: | :--- |
 | **OpenClaw** — AI Security | `Advanced` | **100%** | 29 | Dec 2026 |
